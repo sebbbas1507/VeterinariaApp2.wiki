@@ -1,17 +1,17 @@
-####Planeacion 
-* [contrato](firma-Aplicacion)
+## Planeación 
+* [contrato](firma-Aplicación)
 ----
-#####Analisis
+## Análisis
 * Firma de contrato
 ---
-#####Diseño
-* [Diagrama](Diagrama_clases)
+## Diseño
+* [Diagrama](Diagrama clases)
 ---
-#####Construccion
+## Construcción
 * Firma de contrato
 ---
-#####Pruebas
+## Pruebas
 * Firma de contrato
 ---
-#####Implementacion
+## Implementación
 * Firma de contrato
