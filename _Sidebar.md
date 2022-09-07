@@ -1,5 +1,5 @@
 ## Planeación 
-* [CONTRATO.pdf](https://github.com/sebbbas1507/Base_ISoft/files/9518130/CONTRATO.DE.DESARROLLO.DE.SOFTWARE.1.pdf)
+* [Contrato](https://github.com/sebbbas1507/Base_ISoft/files/9518130/CONTRATO.DE.DESARROLLO.DE.SOFTWARE.1.pdf)
 
 
 * [Acta de Inicio](https://github.com/sebbbas1507/Base_ISoft/files/9457179/ACTA.DE.INICIO.DEL.CONTRATO.DEL.PROYECTO.pdf)
