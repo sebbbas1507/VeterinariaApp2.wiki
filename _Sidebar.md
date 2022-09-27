@@ -9,10 +9,10 @@
 
 ----
 ## Análisis
-* [Firma de contrato](https://github.com/sebbbas1507/Base_ISoft/files)
+* Firma de contrato
 ---
 ## Diseño
-* Diagrama clases
+* [Diagrama clases](https://github.com/sebbbas1507/Base_ISoft/files)
 ---
 ## Construcción
 * Firma de contrato
