@@ -10,10 +10,11 @@
 ----
 ## Análisis
 * Firma de contrato
----
-## Diseño
 * [Requerimientos](https://github.com/sebbbas1507/Base_ISoft/wiki/Requerimientos)
 * [Diagrama clases](https://github.com/sebbbas1507/Base_ISoft/wiki/Diagrama_de_Clases)
+---
+## Diseño
+
 ---
 ## Construcción
 * Firma de contrato
