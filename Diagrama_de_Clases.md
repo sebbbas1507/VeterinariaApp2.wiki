@@ -2,18 +2,18 @@
 
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
-| [CU01](CU01-crear-cita) | Crear Cita.   | Alta |
-### Crear Cita
+| [01VET](01VET-crear_perfl) | Crear Perfil   | Alta |
+### Crear Perfil
 ## Identificación
 
 | Campo| Información|
 | -----| ---- |
-| Autor | Vinni - 17/03/2022 |
-| Nombre | Crear Cita |
-| Descripción | Crear una cita con los datos de nombre, identificación y fecha de Nacimiento del paciente, fecha de la cita y tipo de cita (Odontología, Medicina general y Medicina Pediátrica. ) |
-| Datos entrada| nombre, identificación y fecha de Nacimiento del paciente, fecha de la cita y tipo de cita |
+| Autor | Sebbbas - 25/09/2022 |
+| Nombre | Crear Perfil |
+| Descripción | Crear perfil con los datos nombre, identificación, Tipo de mascota, Raza, Sexo, Edad, Nombre de dueño y contraseña. |
+| Datos entrada| nombre, identificación, Tipo de mascota, Raza, Sexo, Edad, Nombre de dueño y contraseña. |
 | Datos salida| N/A |
-| Actor | usuario |
+| Actor | Administrador |
 | Requerimiento  base  |
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
