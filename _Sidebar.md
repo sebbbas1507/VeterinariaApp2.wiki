@@ -12,7 +12,7 @@
 * Firma de contrato
 ---
 ## Diseño
-* [Diagrama](Diagrama clases)
+* Diagrama clases
 ---
 ## Construcción
 * Firma de contrato
