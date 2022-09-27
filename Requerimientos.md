@@ -1,4 +1,4 @@
 ### Requerimientos
 | Código| Nombre corto | Descripcion | Usuario |
 |-------------------------|---------------|-------------------------|-----------|
-| [CU01](CU01-crear-cita) | Crear Cita.   | Alta | n |
+| [01VET](O1VET-crear perfil mascota) | El administrador de la aplicación crea el usuario de  las mascotas que ingresen por primera vez llenando los campos asignados con el nombre, Identificación, Tipo de Mascota, Raza, Sexo,Edad, Dueño y nombre de usuario, y contraseña de perfil de la mascota.   | Alta | n |
