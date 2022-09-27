@@ -12,7 +12,7 @@
 * Firma de contrato
 ---
 ## Diseño
-* [Diagrama clases](Diagrama de Clases)
+* [Diagrama clases](https://github.com/sebbbas1507/Base_ISoft/wiki/Diagrama_de_Clases)
 ---
 ## Construcción
 * Firma de contrato
