@@ -1,0 +1,2 @@
+## A continuación podrá encontrar el cronograma de actividades para el desarrollo de la aplicación de veterinaria.
+* ![Cronograma](https://user-images.githubusercontent.com/112134566/187562947-40ecce43-b726-4ebd-89d9-95a46c98bbf0.png)
