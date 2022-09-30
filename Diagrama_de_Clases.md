@@ -7,4 +7,4 @@
 | [03VET](03VET-Autenticacion) | Historial Medico  | Alta |
 | [04VET](04VET-Añadir_visita) | Añadir Visita  | Alta |
 | [05VET](05VET-Eventos_pendientes) | Eventos Pendientes | Alta |
-| [06VET](06VET-Agendar) | Agendar | Alta |
+| [06VET](06VET-Agendar) | Agendar Visita | Alta |
