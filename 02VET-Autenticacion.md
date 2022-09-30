@@ -9,11 +9,11 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Sebbbas - 25/09/2022 |
-| Nombre | Crear Perfil |
+| Nombre | Autenticación |
 | Descripción | Crear perfil con los datos nombre, identificación, Tipo de mascota, Raza, Sexo, Edad, Nombre de dueño y contraseña. |
 | Datos entrada| nombre, identificación, Tipo de mascota, Raza, Sexo, Edad, Nombre de dueño y contraseña. |
 | Datos salida| N/A |
-| Actor | Administrador |
+| Actor | Administrador - Dueño de Mascota |
 | Requerimiento  base  |
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
