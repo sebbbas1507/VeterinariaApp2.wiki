@@ -17,7 +17,8 @@
 | Requerimiento  base  |
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| ![mockupmedicos]([https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)|](https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png%29%7C)
+| Mockup| ![Captura de pantalla (858)](https://user-images.githubusercontent.com/112134566/194196399-8c36e13f-f7c5-41ac-abf2-9dd2dbc06581.png)
+
 
 ## Flujo
 
