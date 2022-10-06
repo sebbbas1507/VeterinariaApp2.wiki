@@ -2,7 +2,7 @@
 
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
-| [02VET](02VET-Abrir-historial) | Abrir historial medico   | Alta |
+| [03VET](03VET-Abrir-historial) | Abrir historial medico   | Alta |
 ### Historial Medico
 ## Identificacion
 | Campo| Información|
@@ -23,14 +23,14 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
-| 2. Hacer click sobre botón "Desplegar Historial Medico"| 3. Validar que este autenticado  |
-| | 4. Validar que exixta Historial Medico|
-| | 5. Validar la fecha de cita sea mayor a hoy|
-| | 6. Validar el tipo de fecha según la edad
+| 2. Hacer clic sobre botón "Desplegar Historial Medico"| 3. Validar que este autenticado  |
+| | 4. Validar que exista Historial Medico|
+| | 5. Buscar y Mostrar el Historial Medico de la mascota |
+
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de crear cita|
+| 4. No existe historial medico | 4.1. No se encuentra  |
+|  | 4.2. Mensaje en pantalla "No existe historial medico"|
+|  | 4.3. Mostrar la vetana de Agregar visita|
