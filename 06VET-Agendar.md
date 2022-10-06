@@ -2,16 +2,16 @@
 
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
-| [06VET](06VET-Agendar_visita) | Agendar Visita   | Alta |
-### Agendar Visita
+| [06VET](06VET-Agendar_cita) | Agendar Cita   | Alta |
+### Agendar Cita
 ## Identificación
 
 | Campo| Información|
 | -----| ---- |
 | Autor | Sebbbas - 25/09/2022 |
-| Nombre | Agendar Visita |
+| Nombre | Agendar Cita |
 | Descripción | Agendar una vistita en una fecha próxima disponible en el calendario con los datos fecha de la cita, hora de la cita, identificación. |
-| Datos entrada| identificación, fecha visita, Hora visita. |
+| Datos entrada| identificación, fecha cita, Hora cita. |
 | Datos salida| Mensaje de confirmación |
 | Actor | Administrador- Dueño mascota  |
 | Requerimiento  base  |
@@ -27,11 +27,11 @@
 | 2. Hacer clic sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
 | | 4. Validar que la fecha de cita sea mayor a la actual|
 | | 5. Validar la fecha y hora de cita este disponible |
-| | 6. Validar el tipo de fecha según la e |
+
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
 | 3. Los datos no son vacíos | 3.1. No almaceno  |
 |  | 3.2. Mensaje en pantalla "Datos vacíos" |
-|  | 3.3. Volver a la pantalla Eventos Pendientes |
+|  | 3.3. Volver a la pantalla Agendar cita |
