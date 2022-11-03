@@ -1,1 +1,3 @@
-Welcome to the Base_ISoft wiki!
+Aplicacion para el manejo de una veterinaria.
+
+Contacto: jmonroys2@ucentral.edu.co
