@@ -7,14 +7,10 @@
 
 ----
 ## Análisis
-* Firma de contrato
 * [Requerimientos](https://github.com/sebbbas1507/Base_ISoft/wiki/Requerimientos)
 * [Diagrama casos de uso](https://github.com/sebbbas1507/Base_ISoft/wiki/Diagrama_de_Casos)
 * [Documentación Casos de usso](https://github.com/sebbbas1507/Base_ISoft/wiki/Diagrama_de_Clases)
 * [Diagrama Conceptual](https://github.com/sebbbas1507/Base_ISoft/wiki/Diagrama_Conceptual)
-
-
-
 
 ---
 ## Diseño
