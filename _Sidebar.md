@@ -1,7 +1,7 @@
 ## Planeación 
 
 * [Contrato](https://github.com/sebbbas1507/Base_ISoft/wiki/Contarto)
-* [Acta de Inicio](https://github.com/sebbbas1507/Base_ISoft/files/9457179/ACTA.DE.INICIO.DEL.CONTRATO.DEL.PROYECTO.pdf)
+* [Acta de Inicio](https://github.com/sebbbas1507/Base_ISoft/wiki/Acta de Inicio)
 * [Cronograma](https://github.com/sebbbas1507/Base_ISoft/wiki/Cronograma)
 
 ----
