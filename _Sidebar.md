@@ -13,6 +13,8 @@
 ---
 ## Diseño
 * [Modelo de Dominio](https://github.com/sebbbas1507/Base_ISoft/wiki/Diagrama_Conceptual)
+* [Modelo Entidad Realacion](https://github.com/sebbbas1507/Base_ISoft/wiki/Modelo_ER)
+
 ---
 ## Construcción
 * [Construcción Codigo](https://github.com/sebbbas1507/Base_ISoft/wiki/Construccion)
