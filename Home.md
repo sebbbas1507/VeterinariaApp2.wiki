@@ -4,6 +4,6 @@ Universidad Central
 
 Estudiante Ingeniería de Sistemas
 
-| Desarrollado Por: | Juan Sebastián Monroy |
+| Desarrollado Por: | Contacto |
 |------------------|-------------------|
-| Contacto: | jmonroys2@ucentral.edu.co |
+| Juan Sebastián Monroy | jmonroys2@ucentral.edu.co |
