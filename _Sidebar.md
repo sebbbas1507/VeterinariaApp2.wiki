@@ -20,5 +20,5 @@
 ## Pruebas
 * Firma de contrato
 ---
-## Implementación
+## Implantación
 * Firma de contrato
