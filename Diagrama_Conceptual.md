@@ -1,3 +1,3 @@
 ### Diagrama conceptual
 
-![Captura de pantalla (2)](https://user-images.githubusercontent.com/112134566/194438413-3bf79ea5-70e7-44a4-a275-f9cf6a750194.png)
+![Captura de pantalla (3)](https://user-images.githubusercontent.com/112134566/199857590-7f54dc43-90f9-4426-84dc-ca8ba7dfc07f.png)
