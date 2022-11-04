@@ -15,7 +15,7 @@
 * [Modelo de Dominio](https://github.com/sebbbas1507/Base_ISoft/wiki/Diagrama_Conceptual)
 ---
 ## Construcción
-* Firma de contrato
+* [Construcción Codigo](https://github.com/sebbbas1507/Base_ISoft/wiki/Construccion)
 ---
 ## Pruebas
 * Firma de contrato
