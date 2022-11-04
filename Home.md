@@ -1,8 +1,8 @@
 Documentación del proceso de desarrollo de una Aplicación para el manejo de una veterinaria.
 
-Universidad Central
-
 Estudiante Ingeniería de Sistemas
+
+Universidad Central
 
 | Desarrollado Por: | Contacto |
 |------------------|-------------------|
