@@ -6,4 +6,4 @@
 | [03VET](03VET-Abrir_historial_medico) | Historial Medico   | Al ingresar el nombre de usuario y contraseña del perfil de la mascota se podrá visualizar  el historial clinico. | Administrador |
 | [04VET](04VET-Añadir_visita) | Añadir Visita   | El administrador de la aplicación ingresará un ticket con la fecha de ingreso de la mascota,síntomas de la mascota, Diagnostico, tipo de tratamiento y medicamentos si es el caso. | Administrador |
 | [05VET](05VET-Mostrar_eventos_pendientes) | Eventos Pendientes   | Al pasar la autenticación se mostrará al lado izquierdo de la pantalla los tratamientos próximos a realizarle a la mascota | Administrador- Dueño de Mascota |
-| [06VET](O6VET-agendar_visita) | Agendar Cita   | El dueño de la mascota podra agendar una cita para su mascota por medio de la aplicacion accediendo a la cuenta y llenando los datos de Identificacion - Fecha - Hora  |  Dueño de Mascota |
+| [06VET](06VET-Agendar) | Agendar Cita   | El dueño de la mascota podra agendar una cita para su mascota por medio de la aplicacion accediendo a la cuenta y llenando los datos de Identificacion - Fecha - Hora  |  Dueño de Mascota |
