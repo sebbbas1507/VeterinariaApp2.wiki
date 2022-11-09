@@ -10,7 +10,7 @@
 | -----| ---- |
 | Autor | Sebbbas - 25/09/2022 |
 | Nombre | Crear Perfil |
-| Descripción | Se ingresaran los datos de la causa de la visita de la mascota a la veterinaria. |
+| Descripción | Se ingresaran los datos de la causa de la visita de la mascota a la veterinaria y su tratamiento. |
 | Datos entrada| Fecha, Hora, Síntomas, Enfermedades, Posibles causas, Revisión, Tratamiento. |
 | Datos salida| N/A |
 | Actor | Administrador |
